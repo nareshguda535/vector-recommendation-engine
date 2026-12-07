@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Model caches / generated indexes (rebuilt at runtime)
+.cache/
+*.index
+
+*.log
+.DS_Store

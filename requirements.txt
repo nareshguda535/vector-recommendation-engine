@@ -1,0 +1,6 @@
+sentence-transformers>=2.7
+faiss-cpu>=1.8
+scikit-learn>=1.4
+numpy>=1.26
+# Without sentence-transformers the project falls back to TF-IDF vectors;
+# without faiss-cpu it falls back to an equivalent numpy cosine search.
